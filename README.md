@@ -1,7 +1,3 @@
-<!-- Animated Wave Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:1d4ed8,100:0f172a&height=180&section=header&text=Muhammad%20Sadeem&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Founder%20%26%20Lead%20Developer%20%40%20ORTEXRA%20%7C%20AI%20Builder%20%7C%20ICS%20Student&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
-</div>
 
 <!-- Animated Typing Terminal Subheader -->
 <div align="center">
@@ -65,7 +61,7 @@
 
 <br/>
 
-* **Languages & Databases:** Python, C/C++ (FBISE Curriculum), HTML5, CSS3, SQL, Supabase
+* **Languages & Databases:** Python, C/C++, HTML5, CSS3, SQL, Supabase
 * **AI & Developer Tools:** AI/ML APIs, Prompt Engineering, Full-Stack Prototyping (`native.builder`), Git, GitHub, VS Code
 * **Spoken Languages:** English (Fluent), Urdu (Native)
 
