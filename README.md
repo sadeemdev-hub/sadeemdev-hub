@@ -2,7 +2,7 @@
 <!-- Animated Typing Terminal Subheader -->
 <div align="center">
   <a href="https://ortexra.nativelyai.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+ORTEXRA+%E2%80%94+AI-Powered+Growth+Operating+System;Full-Stack+AI+Prototyping+%7C+Python+%7C+C%2B%2B+%7C+Supabase;HSSC+ICS+Student+(93%25+Mathematics+%7C+92.5%25+Computer+Science)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+ORTEXRA+%E2%80%94+AI-Powered+Growth+Operating+System;Full-Stack+AI+Prototyping+%7C+Python+%7C+C%2B%2B+%7C+Supabase" alt="Typing SVG" />
   </a>
 </div>
 
